@@ -1,0 +1,8 @@
+rule,description,passed,failed,fail_rate_pct
+AMOUNT_POSITIVE,Transaction amount must be positive,98511,489,0.494
+AMOUNT_RANGE,"Amount must fall within plausible bounds (10 - 50,000)",97999,1001,1.011
+ACCOUNT_ID_FORMAT,Account ID must match ACCxxxx format,99000,0,0.0
+CATEGORY_VALID,Category must be one of the known asset classes,99000,0,0.0
+STATUS_VALID,Status must be a recognised settlement state,99000,0,0.0
+NO_NULLS_CRITICAL,"Critical fields (record_id, account_id, amount) must not be null",99000,0,0.0
+NO_DUPLICATE_RECORD_ID,record_id should be unique within a source,97000,2000,2.02

@@ -1,0 +1,2 @@
+total_records_source_a,total_records_source_b,validation_fail_rate_a_pct,validation_fail_rate_b_pct,matched_records,l1_issue_count,l2_issue_count,reconciliation_match_rate_pct,anomaly_flagged_count,anomaly_rate_pct,accounts_flagged_for_spikes,runtime_seconds
+100000,99000,0.0,3.014,96287,1720,2993,96.287,736,0.736,1,3.94
